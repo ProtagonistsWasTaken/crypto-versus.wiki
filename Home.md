@@ -1,0 +1,8 @@
+# Welcome to the Crypto_Versus wiki!
+Here you will find everything you need to know about the game!
+
+* ## [App Help](#)
+  Get Help with Crypto-Versus
+
+* ## [Meta](#)
+  Info about the project itself. such as how to contribute etc
