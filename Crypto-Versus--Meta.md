@@ -8,4 +8,9 @@ The first thing you will need to do is figure out what hosting service you are g
 <details>
   <summary>Heroku Prerequisite</summary>
 If using Heroku, you will need to do the following (after you have created your project)
+
+- go to your app settings (https://dashboard.heroku.com/apps/your-app-name/settings) !! CHANGE "YOUR-APP-NAME" TO THE NAME OF YOUR APP !!
+- click "Add Buildpack"
+- choose node.js
+
 </details>
