@@ -1,32 +1,8 @@
 # Crypto Versus
 
-# Crypto Versus
-
 ### A Multiplayer Versus Hacking Simulation
 
 Inspired by the Steam game [Bitburner](https://store.steampowered.com/app/1812820/Bitburner/)
-
-
-
-
-## Table of content
-
-This guide goes for quite a while so you can click on any of the links to skip
-
-Cannot find the problem below?  
-Try looking at some [possible outputs for all endpoints](#possible-outputs-any-endpoint)
-
-* [Routes](#routes)
-    * [/signup](#signup)
-    * [/login](#login)
-    * [/edit-account](#edit-account)
-    * [/delete-account](#delete-account)
-    * [/refresh-token](#refresh-token)
-    * [/key](#key)
-    * [/dostuff](#dostuff)
-* [Community](#community)
-
-
 
 ## How to use?
 
