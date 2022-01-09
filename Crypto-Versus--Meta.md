@@ -34,4 +34,4 @@ Then you can edit it accordingly.
 </details>
 
 ## How to contribute
-This is an open-source project welcoming contributors with open arms. You may do whatever you want with the code as long as it is permissible by our [license](https://github.com/ProtagonistsWasTaken/crypto_versus/LICENSE.txt). 
+This is an open-source project welcoming contributors with open arms. You may do whatever you want with the code as long as it is permissible by our [license](https://github.com/ProtagonistsWasTaken/crypto_versus/LICENSE). 
