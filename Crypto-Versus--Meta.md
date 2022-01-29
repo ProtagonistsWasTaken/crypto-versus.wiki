@@ -18,7 +18,7 @@ You need to set up your project in a way that runs the following command on star
 
 Now, you need to add the env variables. the two required variables for this project are
 
-- `DB_PASSWORD`: create a MongoDB database and put the password here
+- `DB_URL`: create a MongoDB database and put the URL here including the username and password if required.
 - `PORT`: the port that the API will listen to. if you are using Heroku then this is not required.
 
 <details>
