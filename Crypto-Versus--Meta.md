@@ -26,7 +26,7 @@ Now, you need to add the env variables. the two required variables for this proj
 If you are using your PC, then make a file called `.env` in the root directory and paste the following data:
 
 ```
-DB_PASSWORD=PASSWORD_WITHOUT_QUOTES
+DB_PASSWORD=DATABASE_PASSWORD_WITHOUT_QUOTES
 PORT=80
 ```
 
